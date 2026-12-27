@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Secretos
+.env
+cookies.txt
+*.cookies.txt
+
+# Salida de audio
+downloads/
+*.wav
+*.flac
+*.opus
+*.m4a
+*.webm
+
+# OS / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# C++ / JUCE / CMake (plugin)
+plugin/build/
+plugin/build-dist/
+plugin/out/
+plugin/cmake-build-*/
+plugin/_deps/
+*.vst3
+*.pdb
+*.ilk
+*.obj
+CMakeUserPresets.json
+
+# Empaquetado
+installer/output/
+installer/deps/

@@ -1,0 +1,72 @@
+{
+ "title": "Discovery",
+ "type": "Album",
+ "year": "2001",
+ "artists": [
+  {
+   "name": "Daft Punk",
+   "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+  }
+ ],
+ "trackCount": 3,
+ "audioPlaylistId": "OLAK5uy_mz6eafmqdRHSaR4IwG0ll6J6rgv0_ZpGw",
+ "thumbnails": [
+  {
+   "url": "https://yt3.googleusercontent.com/qrY7xjdjqL0FEneZKHk845JeeFjdWOgexUa_BhsUxskJ2iflhzpbofqGJZBcPHDGU9JjoZflE4yn3P74=w226-h226-l90-rj",
+   "width": 226,
+   "height": 226
+  },
+  {
+   "url": "https://yt3.googleusercontent.com/qrY7xjdjqL0FEneZKHk845JeeFjdWOgexUa_BhsUxskJ2iflhzpbofqGJZBcPHDGU9JjoZflE4yn3P74=w544-h544-l90-rj",
+   "width": 544,
+   "height": 544
+  }
+ ],
+ "tracks": [
+  {
+   "videoId": "FGBhQbmPwH8",
+   "title": "One More Time",
+   "artists": [
+    {
+     "name": "Daft Punk",
+     "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+    }
+   ],
+   "album": "Discovery",
+   "duration": "5:21",
+   "duration_seconds": 321,
+   "trackNumber": 1,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV"
+  },
+  {
+   "videoId": "L93-7vRfxNs",
+   "title": "Aerodynamic",
+   "artists": [
+    {
+     "name": "Daft Punk",
+     "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+    }
+   ],
+   "album": "Discovery",
+   "duration": "3:33",
+   "duration_seconds": 213,
+   "trackNumber": 2,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV"
+  },
+  {
+   "videoId": "4whD6uAryMs",
+   "title": "Digital Love",
+   "artists": [
+    {
+     "name": "Daft Punk",
+     "id": "UCRr1xG_2WIDs18a6cIiCxeA"
+    }
+   ],
+   "album": "Discovery",
+   "duration": "5:02",
+   "duration_seconds": 302,
+   "trackNumber": 3,
+   "videoType": "MUSIC_VIDEO_TYPE_OMV"
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.sh text eol=lf
+*.cpp text eol=lf
+*.h text eol=lf
+*.ps1 text eol=crlf
+*.iss text eol=crlf
